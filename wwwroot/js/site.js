@@ -1,1 +1,0 @@
-// CSCSTORE client-side scripts
